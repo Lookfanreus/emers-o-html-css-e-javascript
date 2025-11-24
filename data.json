@@ -1,0 +1,1143 @@
+[
+    {
+        "nome": "Javascript",
+        "descricao": "Linguagem de programação usada principalmente para desenvolvimento web.",
+        "ano": 1995,
+        "criador": "Brendan Eich",
+        "usos": [
+            "Desenvolvimento de sites interativos",
+            "Desenvolvimento de aplicações web",
+            "Desenvolvimento de jogos",
+            "Desenvolvimento de aplicativos móveis"
+        ],
+        "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+    },
+    {
+        "nome": "Python",
+        "descricao": "Linguagem de programação usada principalmente em ciência de dados e inteligencia artificial.",
+        "ano": 1991,
+        "criador": "Guido van Rossum",
+        "usos": [
+            "Desenvolvimento web",
+            "Ciência de dados",
+            "Automação de tarefas",
+            "Inteligência artificial"
+        ],
+        "link": "https://docs.python.org/pt-br/3.15/"
+    },
+    {
+        "nome": "Java",
+        "descricao": "Linguagem de programação orientada a objetos, popular para aplicações empresariais.",
+        "ano": 1995,
+        "criador": "James Gosling",
+        "usos": [
+            "Desenvolvimento de aplicações Android",
+            "Aplicações web de grande escala",
+            "Sistemas embarcados",
+            "Big Data"
+        ],
+        "link": "https://docs.oracle.com/en/java/"
+    },
+    {
+        "nome": "C++",
+        "descricao": "Linguagem de programação de propósito geral com foco em performance, usada em sistemas de software complexos.",
+        "ano": 1985,
+        "criador": "Bjarne Stroustrup",
+        "usos": [
+            "Desenvolvimento de jogos",
+            "Sistemas operacionais",
+            "Software de alta performance",
+            "Aplicações de desktop"
+        ],
+        "link": "https://isocpp.org/get-started"
+    },
+    {
+        "nome": "C#",
+        "descricao": "Linguagem de programação moderna, orientada a objetos e desenvolvida pela Microsoft.",
+        "ano": 2000,
+        "criador": "Microsoft (Anders Hejlsberg)",
+        "usos": [
+            "Desenvolvimento de jogos com Unity",
+            "Aplicações Windows (.NET)",
+            "Serviços web",
+            "Aplicações empresariais"
+        ],
+        "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/"
+    },
+    {
+        "nome": "Swift",
+        "descricao": "Linguagem de programação poderosa e intuitiva criada pela Apple para desenvolvimento em seus ecossistemas.",
+        "ano": 2014,
+        "criador": "Apple Inc.",
+        "usos": [
+            "Desenvolvimento de aplicativos para iOS, macOS, watchOS",
+            "Desenvolvimento de software para servidores"
+        ],
+        "link": "https://developer.apple.com/swift/"
+    },
+    {
+        "nome": "Go",
+        "descricao": "Linguagem de programação compilada e concorrente desenvolvida pelo Google, focada em simplicidade e eficiência.",
+        "ano": 2009,
+        "criador": "Robert Griesemer, Rob Pike, e Ken Thompson",
+        "usos": [
+            "Desenvolvimento de microsserviços",
+            "Ferramentas de linha de comando",
+            "Programação de redes",
+            "Aplicações de backend"
+        ],
+        "link": "https://go.dev/doc/"
+    },
+    {
+        "nome": "Kotlin",
+        "descricao": "Linguagem de programação moderna desenvolvida pela JetBrains, oficialmente suportada pelo Google para desenvolvimento Android.",
+        "ano": 2011,
+        "criador": "JetBrains",
+        "usos": [
+            "Desenvolvimento de aplicativos Android",
+            "Aplicações de backend",
+            "Desenvolvimento web (Kotlin/JS)",
+            "Multiplataforma (Kotlin Multiplatform)"
+        ],
+        "link": "https://kotlinlang.org/docs/home.html"
+    },
+    {
+        "nome": "Ruby",
+        "descricao": "Linguagem de programação dinâmica, de código aberto, com foco na simplicidade e produtividade.",
+        "ano": 1995,
+        "criador": "Yukihiro 'Matz' Matsumoto",
+        "usos": [
+            "Desenvolvimento web com Ruby on Rails",
+            "Scripting e automação",
+            "Prototipagem rápida"
+        ],
+        "link": "https://www.ruby-lang.org/pt/documentation/"
+    },
+    {
+        "nome": "R",
+        "descricao": "Linguagem de programação e ambiente de software para computação estatística e gráficos.",
+        "ano": 1993,
+        "criador": "Ross Ihaka e Robert Gentleman",
+        "usos": [
+            "Análise estatística",
+            "Visualização de dados",
+            "Machine Learning",
+            "Computação científica"
+        ],
+        "link": "https://www.r-project.org/about.html"
+    },
+    {
+        "nome": "PHP",
+        "descricao": "Linguagem de script do lado do servidor amplamente utilizada para desenvolvimento web.",
+        "ano": 1995,
+        "criador": "Rasmus Lerdorf",
+        "usos": [
+            "Desenvolvimento de sites dinâmicos",
+            "Sistemas de gerenciamento de conteúdo (CMS) como WordPress",
+            "Aplicações de e-commerce"
+        ],
+        "link": "https://www.php.net/manual/pt_BR/"
+    },
+    {
+        "nome": "C",
+        "descricao": "Linguagem de programação procedural influente, conhecida por sua eficiência e controle de baixo nível.",
+        "ano": 1972,
+        "criador": "Dennis Ritchie",
+        "usos": [
+            "Desenvolvimento de sistemas operacionais",
+            "Sistemas embarcados",
+            "Compiladores e interpretadores"
+        ],
+        "link": "http://www.open-std.org/jtc1/sc22/wg14/"
+    },
+    {
+        "nome": "TypeScript",
+        "descricao": "Um superset do JavaScript que adiciona tipagem estática opcional à linguagem.",
+        "ano": 2012,
+        "criador": "Microsoft",
+        "usos": [
+            "Aplicações web de grande escala",
+            "Desenvolvimento front-end com frameworks como Angular e React",
+            "Aplicações back-end com Node.js"
+        ],
+        "link": "https://www.typescriptlang.org/docs/"
+    },
+    {
+        "nome": "Dart",
+        "descricao": "Linguagem de programação otimizada para clientes para criar aplicativos rápidos em qualquer plataforma. Desenvolvida pelo Google.",
+        "ano": 2011,
+        "criador": "Google (Lars Bak e Kasper Lund)",
+        "usos": [
+            "Desenvolvimento de aplicativos móveis multiplataforma com Flutter",
+            "Aplicações web",
+            "Aplicações de linha de comando e servidor"
+        ],
+        "link": "https://dart.dev/"
+    },
+    {
+        "nome": "Rust",
+        "descricao": "Linguagem de programação focada em segurança de memória, concorrência e performance.",
+        "ano": 2010,
+        "criador": "Graydon Hoare (Mozilla Research)",
+        "usos": [
+            "Sistemas embarcados",
+            "Ferramentas de linha de comando",
+            "Desenvolvimento de sistemas operacionais",
+            "WebAssembly"
+        ],
+        "link": "https://doc.rust-lang.org/book/"
+    },
+    {
+        "nome": "Lua",
+        "descricao": "Linguagem de script leve, de alta performance, projetada para ser facilmente embarcada em outras aplicações.",
+        "ano": 1993,
+        "criador": "Roberto Ierusalimschy, Luiz Henrique de Figueiredo, e Waldemar Celes (PUC-Rio)",
+        "usos": [
+            "Desenvolvimento de jogos (e.g., Roblox, World of Warcraft)",
+            "Aplicações embarcadas",
+            "Scripting em aplicações (e.g., Redis, Nginx)"
+        ],
+        "link": "https://www.lua.org/docs.html"
+    },
+    {
+        "nome": "Scala",
+        "descricao": "Linguagem que combina programação orientada a objetos e funcional, projetada para ser concisa e rodar na JVM.",
+        "ano": 2004,
+        "criador": "Martin Odersky",
+        "usos": [
+            "Big Data (com Apache Spark)",
+            "Desenvolvimento web (com Play Framework)",
+            "Sistemas concorrentes e distribuídos"
+        ],
+        "link": "https://www.scala-lang.org/documentation/"
+    },
+    {
+        "nome": "Perl",
+        "descricao": "Linguagem de programação dinâmica e interpretada, conhecida por sua forte capacidade de processamento de texto.",
+        "ano": 1987,
+        "criador": "Larry Wall",
+        "usos": [
+            "Administração de sistemas",
+            "Bioinformática",
+            "Desenvolvimento web (CGI scripts)",
+            "Automação de tarefas"
+        ],
+        "link": "https://www.perl.org/docs.html"
+    },
+    {
+        "nome": "Fortran",
+        "descricao": "Linguagem de programação de propósito geral, imperativa, especialmente adequada para computação numérica e científica.",
+        "ano": 1957,
+        "criador": "John Backus (IBM)",
+        "usos": [
+            "Computação de alta performance (HPC)",
+            "Modelagem climática e meteorológica",
+            "Física e engenharia computacional"
+        ],
+        "link": "https://fortran-lang.org/"
+    },
+    {
+        "nome": "COBOL",
+        "descricao": "Linguagem de programação compilada voltada para negócios, finanças e sistemas administrativos para empresas e governos.",
+        "ano": 1959,
+        "criador": "CODASYL (Grace Hopper)",
+        "usos": [
+            "Sistemas de mainframe",
+            "Processamento de transações bancárias",
+            "Aplicações governamentais e de seguros"
+        ],
+        "link": "https://www.iso.org/standard/74527.html"
+    },
+    {
+        "nome": "Assembly",
+        "descricao": "Linguagem de programação de baixo nível com forte correspondência entre as instruções e o código de máquina da arquitetura.",
+        "ano": 1949,
+        "criador": "Varia com a arquitetura do processador",
+        "usos": [
+            "Drivers de dispositivo",
+            "Sistemas embarcados de tempo real",
+            "Desenvolvimento de kernels de SO"
+        ],
+        "link": "https://en.wikipedia.org/wiki/Assembly_language"
+    },
+    {
+        "nome": "Lisp",
+        "descricao": "Uma família de linguagens de programação com uma longa história e uma distinta notação de prefixo totalmente entre parênteses, chamada S-expressions.",
+        "ano": 1958,
+        "criador": "John McCarthy",
+        "usos": [
+            "Inteligência artificial",
+            "Pesquisa acadêmica",
+            "Sistemas de prototipagem rápida",
+            "Editores de texto como Emacs"
+        ],
+        "link": "https://common-lisp.net/"
+    },
+    {
+        "nome": "Haskell",
+        "descricao": "Linguagem de programação puramente funcional, estaticamente tipada, com inferência de tipo e avaliação preguiçosa (lazy evaluation).",
+        "ano": 1990,
+        "criador": "Comitê de pesquisa (Simon Peyton Jones, Philip Wadler, etc.)",
+        "usos": [
+            "Pesquisa acadêmica",
+            "Análise de dados",
+            "Desenvolvimento de compiladores",
+            "Aplicações web"
+        ],
+        "link": "https://www.haskell.org/documentation/"
+    },
+    {
+        "nome": "Elixir",
+        "descricao": "Linguagem funcional, concorrente e dinâmica, construída sobre a Máquina Virtual Erlang (BEAM) para criar aplicações escaláveis e de baixa latência.",
+        "ano": 2012,
+        "criador": "José Valim",
+        "usos": [
+            "Aplicações web de alta concorrência",
+            "Sistemas de comunicação em tempo real (chat, streaming)",
+            "Sistemas distribuídos e tolerantes a falhas"
+        ],
+        "link": "https://elixir-lang.org/docs.html"
+    },
+    {
+        "nome": "Pascal",
+        "descricao": "Linguagem de programação imperativa e procedural, projetada para encorajar boas práticas de programação usando programação estruturada.",
+        "ano": 1970,
+        "criador": "Niklaus Wirth",
+        "usos": [
+            "Ensino de programação",
+            "Desenvolvimento de software (e.g., Skype original)",
+            "Sistemas embarcados"
+        ],
+        "link": "https://en.wikipedia.org/wiki/Pascal_(programming_language)"
+    },
+    {
+        "nome": "Objective-C",
+        "descricao": "Linguagem de programação orientada a objetos de propósito geral que adiciona mensagens no estilo Smalltalk à linguagem C.",
+        "ano": 1984,
+        "criador": "Brad Cox e Tom Love",
+        "usos": [
+            "Desenvolvimento para macOS e iOS (legado)",
+            "Frameworks NeXTSTEP, OPENSTEP e Cocoa"
+        ],
+        "link": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html"
+    },
+    {
+        "nome": "Julia",
+        "descricao": "Linguagem de programação de alto nível e alto desempenho para computação técnica, com sintaxe familiar a outros ambientes de computação.",
+        "ano": 2012,
+        "criador": "Jeff Bezanson, Stefan Karpinski, Viral B. Shah, Alan Edelman",
+        "usos": [
+            "Computação científica",
+            "Machine learning",
+            "Visualização de dados",
+            "Computação paralela"
+        ],
+        "link": "https://julialang.org/documentation/"
+    },
+    {
+        "nome": "Ada",
+        "descricao": "Linguagem de programação estruturada e estaticamente tipada, projetada para sistemas de software grandes, de longa duração e de alta integridade.",
+        "ano": 1980,
+        "criador": "Jean Ichbiah (CII Honeywell Bull)",
+        "usos": [
+            "Sistemas de aviação e aeroespaciais",
+            "Controle de tráfego aéreo",
+            "Sistemas militares",
+            "Sistemas de tempo real"
+        ],
+        "link": "http://www.ada-auth.org/"
+    },
+    {
+        "nome": "Clojure",
+        "descricao": "Um dialeto moderno e dinâmico da linguagem de programação Lisp na plataforma Java (JVM).",
+        "ano": 2007,
+        "criador": "Rich Hickey",
+        "usos": [
+            "Desenvolvimento web",
+            "Processamento de dados",
+            "Sistemas concorrentes",
+            "Computação distribuída"
+        ],
+        "link": "https://clojure.org/"
+    },
+    {
+        "nome": "Erlang",
+        "descricao": "Linguagem de programação funcional e concorrente com um sistema de tempo de execução focado em tolerância a falhas e alta disponibilidade.",
+        "ano": 1986,
+        "criador": "Joe Armstrong, Robert Virding, Mike Williams (Ericsson)",
+        "usos": [
+            "Sistemas de telecomunicações",
+            "Aplicações de mensagens (e.g., WhatsApp)",
+            "Bancos de dados distribuídos (e.g., Riak, CouchDB)",
+            "Sistemas de alta disponibilidade"
+        ],
+        "link": "https://www.erlang.org/docs"
+    },
+    {
+        "nome": "Scheme",
+        "descricao": "Um dialeto minimalista da linguagem de programação Lisp, conhecido por sua elegância e simplicidade.",
+        "ano": 1975,
+        "criador": "Guy L. Steele e Gerald Jay Sussman",
+        "usos": [
+            "Ensino de ciência da computação",
+            "Inteligência artificial",
+            "Linguagem de script extensível"
+        ],
+        "link": "https://schemers.org/"
+    },
+    {
+        "nome": "Smalltalk",
+        "descricao": "Uma das primeiras e mais influentes linguagens de programação puramente orientadas a objetos, com um ambiente de desenvolvimento integrado.",
+        "ano": 1972,
+        "criador": "Alan Kay, Dan Ingalls, Adele Goldberg (Xerox PARC)",
+        "usos": [
+            "Prototipagem rápida",
+            "Desenvolvimento de GUI",
+            "Educação em OOP",
+            "Sistemas de simulação"
+        ],
+        "link": "http://www.smalltalk.org/"
+    },
+    {
+        "nome": "MATLAB",
+        "descricao": "Linguagem de programação de alto nível e ambiente interativo para computação numérica, visualização e programação.",
+        "ano": 1984,
+        "criador": "Cleve Moler",
+        "usos": [
+            "Análise de dados e visualização",
+            "Desenvolvimento de algoritmos",
+            "Engenharia e computação científica",
+            "Modelagem e simulação"
+        ],
+        "link": "https://www.mathworks.com/products/matlab.html"
+    },
+    {
+        "nome": "CSS",
+        "descricao": "Linguagem de folha de estilo usada para descrever a apresentação de um documento escrito em HTML.",
+        "ano": 1996,
+        "criador": "Håkon Wium Lie e Bert Bos (W3C)",
+        "usos": [
+            "Estilização de páginas web",
+            "Criação de layouts responsivos",
+            "Animações e transições visuais",
+            "Design de interfaces de usuário"
+        ],
+        "link": "https://developer.mozilla.org/pt-BR/docs/Web/CSS"
+    },
+    {
+        "nome": "Shell",
+        "descricao": "Linguagem de script de linha de comando para interagir com o sistema operacional e automatizar tarefas (ex: Bash).",
+        "ano": 1979,
+        "criador": "Stephen Bourne (para o Bourne Shell)",
+        "usos": [
+            "Automação de tarefas de sistema",
+            "Gerenciamento de arquivos e processos",
+            "Scripts de build e deploy",
+            "Administração de servidores"
+        ],
+        "link": "https://www.gnu.org/software/bash/manual/"
+    },
+    {
+        "nome": "PowerShell",
+        "descricao": "Shell de linha de comando e linguagem de script da Microsoft, construído sobre o .NET, para automação e gerenciamento.",
+        "ano": 2006,
+        "criador": "Microsoft (Jeffrey Snover)",
+        "usos": [
+            "Administração de sistemas Windows",
+            "Automação de tarefas com .NET",
+            "Gerenciamento de configuração (Desired State Configuration)",
+            "Administração de serviços em nuvem (Azure)"
+        ],
+        "link": "https://docs.microsoft.com/pt-br/powershell/"
+    },
+    {
+        "nome": "SQL",
+        "descricao": "Linguagem de domínio específico projetada para gerenciar e consultar dados em sistemas de gerenciamento de banco de dados relacional.",
+        "ano": 1974,
+        "criador": "Donald D. Chamberlin e Raymond F. Boyce (IBM)",
+        "usos": [
+            "Consulta e manipulação de dados em bancos de dados",
+            "Criação e modificação de esquemas de banco de dados",
+            "Administração de bancos de dados",
+            "Análise de dados e relatórios"
+        ],
+        "link": "https://www.iso.org/standard/63555.html"
+    },
+    {
+        "nome": "React",
+        "descricao": "Uma biblioteca JavaScript para a construção de interfaces de usuário baseadas em componentes. Líder incontestável no desenvolvimento frontend moderno.",
+        "ano": 2013,
+        "criador": "",
+        "usos": [
+            "biblioteca",
+            "frontend",
+            "UI/UX",
+            "desenvolvimento web"
+        ],
+        "link": "https://reactjs.org/"
+    },
+    {
+        "nome": "Next.js",
+        "descricao": "Framework React full-stack que permite Server-Side Rendering (SSR), Static Site Generation (SSG) e roteamento fácil, ideal para aplicações React escaláveis e performáticas.",
+        "ano": 2016,
+        "criador": "",
+        "usos": [
+            "framework",
+            "React",
+            "frontend",
+            "backend",
+            "SSR"
+        ],
+        "link": "https://nextjs.org/"
+    },
+    {
+        "nome": "Vue.js",
+        "descricao": "Um framework progressivo para a construção de interfaces de usuário, conhecido por sua facilidade de integração e curva de aprendizado suave.",
+        "ano": 2014,
+        "criador": "",
+        "usos": [
+            "framework",
+            "frontend",
+            "SPA",
+            "desenvolvimento web"
+        ],
+        "link": "https://vuejs.org/"
+    },
+    {
+        "nome": "Angular",
+        "descricao": "Uma plataforma e framework baseada em TypeScript desenvolvida pelo Google para construir grandes aplicações de página única (SPAs).",
+        "ano": 2016,
+        "criador": "",
+        "usos": [
+            "framework",
+            "frontend",
+            "SPA",
+            "Google"
+        ],
+        "link": "https://angular.io/"
+    },
+    {
+        "nome": "Docker",
+        "descricao": "Plataforma que facilita a criação, implantação e execução de aplicações usando contêineres, sendo essencial em DevOps e infraestrutura moderna.",
+        "ano": 2013,
+        "criador": "",
+        "usos": [
+            "conteneirização",
+            "DevOps",
+            "virtualização",
+            "ferramenta"
+        ],
+        "link": "https://www.docker.com/"
+    },
+    {
+        "nome": "Kubernetes",
+        "descricao": "Sistema open-source para automação de implantação, dimensionamento e gerenciamento de aplicações em contêineres, essencial para orquestração em escala.",
+        "ano": 2014,
+        "criador": "",
+        "usos": [
+            "orquestração",
+            "DevOps",
+            "infraestrutura",
+            "automação"
+        ],
+        "link": "https://kubernetes.io/"
+    },
+    {
+        "nome": "AWS Lambda",
+        "descricao": "Serviço de computação serverless da Amazon Web Services (AWS) que permite executar código em resposta a eventos sem gerenciar servidores.",
+        "ano": 2014,
+        "criador": "",
+        "usos": [
+            "serverless",
+            "cloud computing",
+            "FaaS",
+            "AWS"
+        ],
+        "link": "https://aws.amazon.com/lambda/"
+    },
+    {
+        "nome": "Git",
+        "descricao": "Sistema de controle de versão distribuído projetado para lidar com tudo, desde pequenos a grandes projetos com velocidade e eficiência. Essencial para colaboração.",
+        "ano": 2005,
+        "criador": "",
+        "usos": [
+            "controle de versão",
+            "ferramenta",
+            "colaboração",
+            "desenvolvimento"
+        ],
+        "link": "https://git-scm.com/"
+    },
+    {
+        "nome": "PostgreSQL",
+        "descricao": "Sistema de gerenciamento de banco de dados objeto-relacional open-source robusto, conhecido por sua conformidade com SQL e extensibilidade.",
+        "ano": 1996,
+        "criador": "",
+        "usos": [
+            "banco de dados",
+            "SQL",
+            "relacional",
+            "open source"
+        ],
+        "link": "https://www.postgresql.org/"
+    },
+    {
+        "nome": "MongoDB",
+        "descricao": "Banco de dados NoSQL baseado em documentos, conhecido por sua flexibilidade e escalabilidade horizontal, muito usado em aplicações web modernas.",
+        "ano": 2009,
+        "criador": "",
+        "usos": [
+            "banco de dados",
+            "NoSQL",
+            "documentos",
+            "escalabilidade"
+        ],
+        "link": "https://www.mongodb.com/"
+    },
+    {
+        "nome": "Terraform",
+        "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de nuvem de forma declarativa, essencial em ambientes cloud.",
+        "ano": 2014,
+        "criador": "",
+        "usos": [
+            "IaC",
+            "DevOps",
+            "cloud computing",
+            "HashiCorp"
+        ],
+        "link": "https://www.terraform.io/"
+    },
+    {
+        "nome": "Svelte",
+        "descricao": "Framework frontend que compila o código em JavaScript Vanilla em tempo de construção, resultando em menor sobrecarga e maior desempenho.",
+        "ano": 2016,
+        "criador": "",
+        "usos": [
+            "framework",
+            "frontend",
+            "compilador",
+            "desempenho"
+        ],
+        "link": "https://svelte.dev/"
+    },
+    {
+        "nome": "SolidJS",
+        "descricao": "Biblioteca declarativa para criar interfaces de usuário, focada em performance e reatividade fina sem o uso de Virtual DOM.",
+        "ano": 2018,
+        "criador": "",
+        "usos": [
+            "biblioteca",
+            "frontend",
+            "reatividade",
+            "desempenho"
+        ],
+        "link": "https://www.solidjs.com/"
+    },
+    {
+        "nome": "Qwik",
+        "descricao": "Framework web focado em resumabilidade e carregamento instantâneo, minimizando a quantidade de JavaScript que precisa ser carregada inicialmente.",
+        "ano": 2021,
+        "criador": "",
+        "usos": [
+            "framework",
+            "frontend",
+            "performance",
+            "otimização"
+        ],
+        "link": "https://qwik.builder.io/"
+    },
+    {
+        "nome": "Phoenix",
+        "descricao": "Framework web de alto desempenho escrito em Elixir, conhecido por sua robustez e capacidade de lidar com milhões de conexões simultâneas.",
+        "ano": 2014,
+        "criador": "",
+        "usos": [
+            "framework",
+            "backend",
+            "elixir",
+            "web sockets"
+        ],
+        "link": "https://www.phoenixframework.org/"
+    },
+    {
+        "nome": "Django",
+        "descricao": "Framework web de alto nível que encoraja o desenvolvimento rápido e design limpo e pragmático (baseado em Python).",
+        "ano": 2005,
+        "criador": "",
+        "usos": [
+            "framework",
+            "backend",
+            "full-stack",
+            "desenvolvimento web"
+        ],
+        "link": "https://www.djangoproject.com/"
+    },
+    {
+        "nome": "Spring Boot",
+        "descricao": "Estrutura para simplificar a configuração e o desenvolvimento de aplicações stand-alone baseadas no ecossistema Spring (Java).",
+        "ano": 2014,
+        "criador": "",
+        "usos": [
+            "framework",
+            "backend",
+            "microserviços",
+            "jvm"
+        ],
+        "link": "https://spring.io/projects/spring-boot"
+    },
+    {
+        "nome": "NestJS",
+        "descricao": "Framework para construir aplicações eficientes e escaláveis do lado do servidor, baseado em Node.js e inspirado em Angular.",
+        "ano": 2017,
+        "criador": "",
+        "usos": [
+            "framework",
+            "backend",
+            "node.js",
+            "arquitetura"
+        ],
+        "link": "https://nestjs.com/"
+    },
+    {
+        "nome": "Redis",
+        "descricao": "Armazenamento de estrutura de dados em memória (chave-valor) usado como cache, banco de dados e message broker.",
+        "ano": 2009,
+        "criador": "",
+        "usos": [
+            "banco de dados",
+            "cache",
+            "em memória",
+            "key-value"
+        ],
+        "link": "https://redis.io/"
+    },
+    {
+        "nome": "Cassandra",
+        "descricao": "Banco de dados NoSQL distribuído e altamente escalável, projetado para lidar com grandes quantidades de dados em clusters de servidores.",
+        "ano": 2008,
+        "criador": "",
+        "usos": [
+            "banco de dados",
+            "nosql",
+            "distribuído",
+            "big data"
+        ],
+        "link": "https://cassandra.apache.org/"
+    },
+    {
+        "nome": "MariaDB",
+        "descricao": "Sistema de gerenciamento de banco de dados relacional de código aberto, um fork comunitário do MySQL.",
+        "ano": 2009,
+        "criador": "",
+        "usos": [
+            "banco de dados",
+            "relacional",
+            "código aberto",
+            "oltp"
+        ],
+        "link": "https://mariadb.org/"
+    },
+    {
+        "nome": "Helm",
+        "descricao": "Gerenciador de pacotes para Kubernetes que ajuda a definir, instalar e fazer upgrade de aplicações K8s mais complexas.",
+        "ano": 2015,
+        "criador": "",
+        "usos": [
+            "devops",
+            "kubernetes",
+            "gerenciamento de pacotes",
+            "orquestração"
+        ],
+        "link": "https://helm.sh/"
+    },
+    {
+        "nome": "Ansible",
+        "descricao": "Ferramenta de automação de código aberto para provisionamento de software, gerenciamento de configuração e implantação de aplicativos.",
+        "ano": 2012,
+        "criador": "",
+        "usos": [
+            "devops",
+            "automação",
+            "gerenciamento de configuração",
+            "iac"
+        ],
+        "link": "https://www.ansible.com/"
+    },
+    {
+        "nome": "Pulumi",
+        "descricao": "Plataforma de Infraestrutura como Código que permite definir a infraestrutura usando linguagens de programação reais (em vez de DSLs).",
+        "ano": 2017,
+        "criador": "",
+        "usos": [
+            "iac",
+            "devops",
+            "nuvem",
+            "automação"
+        ],
+        "link": "https://www.pulumi.com/"
+    },
+    {
+        "nome": "WebAssembly",
+        "descricao": "Formato de instrução binária de baixo nível para uma máquina virtual baseada em pilha, projetada para ser um alvo de compilação de alto desempenho para a web.",
+        "ano": 2015,
+        "criador": "",
+        "usos": [
+            "compilação",
+            "web",
+            "desempenho",
+            "navegador"
+        ],
+        "link": "https://webassembly.org/"
+    },
+    {
+        "nome": "Kafka",
+        "descricao": "Plataforma de streaming de eventos distribuída projetada para lidar com feeds de dados em tempo real.",
+        "ano": 2011,
+        "criador": "",
+        "usos": [
+            "streaming de dados",
+            "mensageria",
+            "big data",
+            "arquitetura distribuída"
+        ],
+        "link": "https://kafka.apache.org/"
+    },
+    {
+        "nome": "RabbitMQ",
+        "descricao": "Message broker de código aberto que implementa o Advanced Message Queuing Protocol (AMQP).",
+        "ano": 2007,
+        "criador": "",
+        "usos": [
+            "message broker",
+            "mensageria",
+            "assíncrona",
+            "backend"
+        ],
+        "link": "https://www.rabbitmq.com/"
+    },
+    {
+        "nome": "gRPC",
+        "descricao": "Framework de RPC (Remote Procedure Call) de alto desempenho e código aberto, desenvolvido pelo Google, usando HTTP/2 para transporte.",
+        "ano": 2015,
+        "criador": "",
+        "usos": [
+            "protocolo",
+            "microserviços",
+            "comunicação",
+            "api"
+        ],
+        "link": "https://grpc.io/"
+    },
+    {
+        "nome": "FastAPI",
+        "descricao": "Framework web moderno e rápido para construir APIs em Python, baseado em tipagem padrão e assincronicidade.",
+        "ano": 2018,
+        "criador": "",
+        "usos": [
+            "framework",
+            "backend",
+            "api",
+            "desempenho"
+        ],
+        "link": "https://fastapi.tiangolo.com/"
+    },
+    {
+        "nome": "Prometheus",
+        "descricao": "Sistema de monitoramento e alerta de código aberto altamente escalável, projetado para ambientes de microsserviços.",
+        "ano": 2012,
+        "criador": "",
+        "usos": [
+            "monitoramento",
+            "observabilidade",
+            "devops",
+            "alertas"
+        ],
+        "link": "https://prometheus.io/"
+    },
+    {
+        "nome": "Grafana",
+        "descricao": "Plataforma de visualização e análise de código aberto, usada para criar dashboards interativos a partir de diversas fontes de dados.",
+        "ano": 2014,
+        "criador": "",
+        "usos": [
+            "visualização",
+            "monitoramento",
+            "observabilidade",
+            "dashboards"
+        ],
+        "link": "https://grafana.com/"
+    },
+    {
+        "nome": "Ruby on Rails",
+        "descricao": "Framework web MVC (Model-View-Controller) que visa a convenção sobre a configuração, permitindo o rápido desenvolvimento de aplicações web.",
+        "ano": 2004,
+        "criador": "",
+        "usos": [
+            "framework",
+            "backend",
+            "web development",
+            "ruby"
+        ],
+        "link": "https://rubyonrails.org/"
+    },
+    {
+        "nome": "Laravel",
+        "descricao": "Framework web de código aberto para PHP, conhecido por sua sintaxe elegante e recursos robustos para construção de aplicações modernas.",
+        "ano": 2011,
+        "criador": "",
+        "usos": [
+            "framework",
+            "backend",
+            "php",
+            "mvc"
+        ],
+        "link": "https://laravel.com/"
+    },
+    {
+        "nome": ".NET",
+        "descricao": "Plataforma de desenvolvimento de código aberto da Microsoft para construir todos os tipos de aplicações, incluindo web, mobile e desktop.",
+        "ano": 2002,
+        "criador": "",
+        "usos": [
+            "framework",
+            "plataforma",
+            "backend",
+            "microsoft"
+        ],
+        "link": "https://dotnet.microsoft.com/"
+    },
+    {
+        "nome": "Express.js",
+        "descricao": "Framework minimalista e flexível para Node.js, amplamente utilizado para construir APIs robustas e aplicações web.",
+        "ano": 2010,
+        "criador": "",
+        "usos": [
+            "framework",
+            "backend",
+            "javascript",
+            "node.js"
+        ],
+        "link": "https://expressjs.com/"
+    },
+    {
+        "nome": "Gin",
+        "descricao": "Framework web escrito em Go, conhecido por seu alto desempenho e simplicidade, ideal para a construção de microserviços e APIs REST.",
+        "ano": 2014,
+        "criador": "",
+        "usos": [
+            "framework",
+            "backend",
+            "go",
+            "performance"
+        ],
+        "link": "https://gin-gonic.com/"
+    },
+    {
+        "nome": "SQLite",
+        "descricao": "Sistema de gerenciamento de banco de dados relacional que não requer um processo de servidor separado, sendo ideal para aplicações embarcadas e testes.",
+        "ano": 2000,
+        "criador": "",
+        "usos": [
+            "banco de dados",
+            "relacional",
+            "embarcado",
+            "serviço local"
+        ],
+        "link": "https://www.sqlite.org/"
+    },
+    {
+        "nome": "Neo4j",
+        "descricao": "Banco de dados de grafo NoSQL líder, otimizado para o armazenamento e consulta de dados altamente interconectados.",
+        "ano": 2007,
+        "criador": "",
+        "usos": [
+            "banco de dados",
+            "nosql",
+            "grafo",
+            "big data"
+        ],
+        "link": "https://neo4j.com/"
+    },
+    {
+        "nome": "CockroachDB",
+        "descricao": "Banco de dados SQL distribuído, escalável e tolerante a falhas, projetado para sobreviver a falhas de máquina e data centers.",
+        "ano": 2015,
+        "criador": "",
+        "usos": [
+            "banco de dados",
+            "distribuído",
+            "sql",
+            "cloud native"
+        ],
+        "link": "https://www.cockroachlabs.com/"
+    },
+    {
+        "nome": "Vault",
+        "descricao": "Ferramenta da HashiCorp para gerenciar segredos e proteger dados confidenciais, controlando acesso a tokens, senhas e chaves criptográficas.",
+        "ano": 2015,
+        "criador": "",
+        "usos": [
+            "segurança",
+            "devops",
+            "gerenciamento de segredos",
+            "ferramenta"
+        ],
+        "link": "https://www.vaultproject.io/"
+    },
+    {
+        "nome": "Jenkins",
+        "descricao": "Servidor de automação de código aberto para CI/CD (Integração Contínua e Entrega Contínua), amplamente usado para automatizar partes do desenvolvimento de software.",
+        "ano": 2011,
+        "criador": "",
+        "usos": [
+            "ci/cd",
+            "automação",
+            "devops",
+            "ferramenta"
+        ],
+        "link": "https://www.jenkins.io/"
+    },
+    {
+        "nome": "GitLab CI",
+        "descricao": "Ferramenta de Integração Contínua e Entrega Contínua nativamente integrada à plataforma GitLab, utilizando arquivos YAML para definir pipelines.",
+        "ano": 2014,
+        "criador": "",
+        "usos": [
+            "ci/cd",
+            "devops",
+            "plataforma",
+            "automação"
+        ],
+        "link": "https://docs.gitlab.com/ee/ci/"
+    },
+    {
+        "nome": "OpenTofu",
+        "descricao": "Fork open source da ferramenta de Infraestrutura como Código, focado em manter um projeto agnóstico e guiado pela comunidade.",
+        "ano": 2023,
+        "criador": "",
+        "usos": [
+            "iac",
+            "devops",
+            "nuvem",
+            "ferramenta"
+        ],
+        "link": "https://opentofu.org/"
+    },
+    {
+        "nome": "Istio",
+        "descricao": "Uma malha de serviço (Service Mesh) de código aberto que fornece uma maneira uniforme de integrar microserviços, adicionando segurança, roteamento e observabilidade.",
+        "ano": 2017,
+        "criador": "",
+        "usos": [
+            "microserviços",
+            "service mesh",
+            "cloud native",
+            "networking"
+        ],
+        "link": "https://istio.io/"
+    },
+    {
+        "nome": "Envoy",
+        "descricao": "Proxy de serviço de código aberto projetado para arquiteturas de microserviços, atuando como um barramento de comunicação universal.",
+        "ano": 2016,
+        "criador": "",
+        "usos": [
+            "proxy",
+            "microserviços",
+            "edge computing",
+            "networking"
+        ],
+        "link": "https://www.envoyproxy.io/"
+    },
+    {
+        "nome": "Serverless Framework",
+        "descricao": "Framework para desenvolver e implantar arquiteturas serverless em provedores de nuvem, facilitando a gestão de funções FaaS.",
+        "ano": 2015,
+        "criador": "",
+        "usos": [
+            "serverless",
+            "cloud computing",
+            "ferramenta",
+            "devops"
+        ],
+        "link": "https://www.serverless.com/"
+    },
+    {
+        "nome": "Cypress",
+        "descricao": "Framework de testes de front-end de nova geração que facilita a configuração, escrita e execução de testes end-to-end (E2E) em aplicações web.",
+        "ano": 2017,
+        "criador": "",
+        "usos": [
+            "testing",
+            "frontend",
+            "e2e",
+            "ferramenta"
+        ],
+        "link": "https://www.cypress.io/"
+    },
+    {
+        "nome": "Jest",
+        "descricao": "Framework de testes em JavaScript mantido pelo Facebook, focado em simplicidade e velocidade, ideal para testes unitários e de integração.",
+        "ano": 2014,
+        "criador": "",
+        "usos": [
+            "testing",
+            "javascript",
+            "unit tests",
+            "ferramenta"
+        ],
+        "link": "https://jestjs.io/"
+    },
+    {
+        "nome": "Puppet",
+        "descricao": "Plataforma de gerenciamento de configuração que permite definir a infraestrutura como código e automatizar a administração de sistemas.",
+        "ano": 2005,
+        "criador": "",
+        "usos": [
+            "gerenciamento de configuração",
+            "devops",
+            "automação",
+            "iac"
+        ],
+        "link": "https://www.puppet.com/"
+    },
+    {
+        "nome": "Bazel",
+        "descricao": "Ferramenta de construção e teste de código aberto desenvolvida pelo Google, conhecida por sua velocidade, escalabilidade e reprodutibilidade.",
+        "ano": 2015,
+        "criador": "",
+        "usos": [
+            "build system",
+            "devops",
+            "automação",
+            "ferramenta"
+        ],
+        "link": "https://bazel.build/"
+    },
+    {
+        "nome": "Zero Trust",
+        "descricao": "Modelo de segurança que exige verificação estrita para todo usuário e dispositivo, independentemente de sua localização na rede, seguindo o princípio 'nunca confie, sempre verifique'.",
+        "ano": 2010,
+        "criador": "",
+        "usos": [
+            "metodologia",
+            "segurança",
+            "arquitetura",
+            "networking"
+        ],
+        "link": "https://www.cisa.gov/zero-trust"
+    },
+    {
+        "nome": "OAuth 2.0",
+        "descricao": "Protocolo de autorização padrão que permite a um aplicativo obter acesso limitado à conta de um usuário em um serviço HTTP, senza revelar as credenciais de login.",
+        "ano": 2012,
+        "criador": "",
+        "usos": [
+            "protocolo",
+            "segurança",
+            "autenticação",
+            "api"
+        ],
+        "link": "https://oauth.net/2/"
+    }
+]
